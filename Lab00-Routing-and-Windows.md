@@ -35,3 +35,20 @@ wks01-savannah configuration:
   - lusrmgr.msc (Account System Settings) > Users > Add New User (savannah.ciak-loc) > Password Never Expires
   - disable champuser 
 * Static IP address of 10.0.5.100, netmask of 255.255.255.0 and a gateway and DNS of 10.0.5.2 (your fw01 LAN interface)
+
+***
+Continued PfSense Configuration
+* Navigate to https://10.0.5.2 and login using admin/pfsense
+* Follow the FW wizard and make the following changes:
+  * hostname: fw01-savannah
+  * Domain: savannah.local
+  * Primary DNS Server 8.8.8.8
+  * Uncheck block RFC1918 Private Networks (Step 4)
+  * If you change the password, take steps to remember it
+  * EST timezone
+
+***
+AD/DNS Configuration
+* [Documentation](https://github.com/savannahc502/SavC-TechJournal-SYS255/wiki/Week-2%3A-ADDS-%28Active-Directory-Domain-Services%29)
+* On boot, change admin password when prompted and use default settings
+* 
