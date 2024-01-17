@@ -1,0 +1,37 @@
+PreLab: 
+* Take snapshots 
+* Connect Network Adapters 
+  - All should be LAN, Network layer [Firewall](https://github.com/savannahc502/SavC-TechJournal-SYS255/wiki/Week-1%3A-Virutal-Firewall-and-Workstation-Configuration) needs both LAN and WAN
+
+Infrastructure Goal: 
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS265/assets/113316987/b3977317-1067-4c18-ae84-5e569f8a5a87)
+
+***
+
+Firewall Configuration: 
+* em0, WAN, network adapter 1
+  - WAN IP is 10.0.17.113/24
+  - WAN's upstream gateway is 10.0.17.2
+* em1, LAN, network adapter 2
+  - LAN IP is 10.0.5.2/24
+  - No up GW
+* Upon bootup, the firewall will take a second to time out on the configurations. This is because it is trying to reach a dhcp that does not exist. 
+
+Firewall Interface Configuration: 
+* Detailed Instructions [Here](https://github.com/savannahc502/SavC-TechJournal-SYS255/wiki/Week-1%3A-Virutal-Firewall-and-Workstation-Configuration)
+* Follow choice 2 to set interface IPs manually
+* Check connectivity with ping in the shell (8)
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS265/assets/113316987/d5fa214c-9f71-4cba-9e11-f87434a13776)
+
+Web Interface PfSense Configuration:
+* Utilize wks01-savannah to continue firewall configuration 
+
+***
+wks01-savannah configuration: 
+* Change the PC name to wks01-savannah
+* Add a local admin user [(documentation)](https://github.com/savannahc502/SavC-TechJournal-SYS255/wiki/Week-1%3A-Virutal-Firewall-and-Workstation-Configuration)
+  - lusrmgr.msc (Account System Settings) > Users > Add New User (savannah.ciak-loc) > Password Never Expires
+  - disable champuser 
+* Static IP address of 10.0.5.100, netmask of 255.255.255.0 and a gateway and DNS of 10.0.5.2 (your fw01 LAN interface)
