@@ -4,4 +4,4 @@ Welcome to the SavC-TechJournal-SYS265 wiki! This chronicles my labs and notes f
 `Headers Link to the Main Labs of the Week`
 
 ***
-## [[Week 1: Course Overview & Lab Prep]]
+## Week 1: Course Overview & Lab Prep
