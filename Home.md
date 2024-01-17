@@ -1,0 +1,7 @@
+# SYS-265 Welcome
+Welcome to the SavC-TechJournal-SYS265 wiki! This chronicles my labs and notes from Champlain College's SYS-265 class. Some material may be copied from my notes, textbooks, online sources, and Champlain College's materials. **Copying from this or any of my wikis is discouraged due to your risk of committing plagiarism and copyright issues.** 
+
+`Headers Link to the Main Labs of the Week`
+
+***
+## [[Week 1: Course Overview & Lab Prep]]
