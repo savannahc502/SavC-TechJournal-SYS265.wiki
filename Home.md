@@ -5,3 +5,5 @@ Welcome to the SavC-TechJournal-SYS265 wiki! This chronicles my labs and notes f
 
 ***
 ## Week 1: Course Overview & Lab Prep
+
+[[Lab00 Routing and Windows]]
