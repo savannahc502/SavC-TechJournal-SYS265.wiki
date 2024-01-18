@@ -118,6 +118,7 @@ Test savannah.ciak-adm login on mgmt01-savannah
 
 Do the necessary tasks to add wks01-savannah to the domain
 - Either network and sharing center or cmd commands to join domain
+  - Control Panel > System and Security > System > Change Settings > Change (for name or domain) > Click Domain > Write "savannah.local"
 - change DNS lookup to ad01-savannah at 10.0.5.5 
 - Check PTR and A records
 - Check connectivity with pings of IPs and Hostnames 
