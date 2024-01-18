@@ -34,6 +34,7 @@ wks01-savannah configuration:
 * Add a local admin user [(documentation)](https://github.com/savannahc502/SavC-TechJournal-SYS255/wiki/Week-1%3A-Virutal-Firewall-and-Workstation-Configuration)
   - lusrmgr.msc (Account System Settings) > Users > Add New User (savannah.ciak-loc) > Password Never Expires
   - disable champuser 
+  - DONT BE SILLY LIKE ME REMEMBER TO ADD savannah.ciak-loc TO THE ADMIN GROUP FIRST (thankful for snapshots). 
 * Static IP address of 10.0.5.100, netmask of 255.255.255.0 and a gateway and DNS of 10.0.5.2 (your fw01 LAN interface)
 
 ***
