@@ -84,5 +84,14 @@ Configurations:
     - Can check this with `whoami` on the AD
 
 Reboot, log in to the **domain** (not the local host) as savannah\administrator
+* server manager > manage > add roles and features > features (select the same from below) 
 
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS265/assets/113316987/3cdf17ae-7161-4988-bb35-e20576a19fd6)
+* After installation is complete, add ad01 to the list of managed servers.
+  - [Previous documentation](https://github.com/savannahc502/SavC-TechJournal-SYS255/wiki/Week-7%3A-Server-Core-and-File-Services#configuring-the-file-server-with-cli-and-ads-server-manager)
+    - Right click on All Servers > Add Servers > type "ad" and click "find now" > select the file server hostname > After completion the all servers category should appear
 
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS265/assets/113316987/f623ecb5-e69e-4605-9ef6-8f88aeb8954b)
+
+***
+Active Directory Users on mgmt01-savannah
