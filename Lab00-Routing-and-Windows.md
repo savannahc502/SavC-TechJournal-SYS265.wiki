@@ -86,7 +86,7 @@ Configurations:
 Reboot, log in to the **domain** (not the local host) as savannah\administrator
 * server manager > manage > add roles and features > features (select the same from below) 
 
-![image](https://github.com/savannahc502/SavC-TechJournal-SYS265/assets/113316987/3cdf17ae-7161-4988-bb35-e20576a19fd6)
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS265/assets/113316987/71361c6d-9b07-4752-ac43-92bb04929257)
 * After installation is complete, add ad01 to the list of managed servers.
   - [Previous documentation](https://github.com/savannahc502/SavC-TechJournal-SYS255/wiki/Week-7%3A-Server-Core-and-File-Services#configuring-the-file-server-with-cli-and-ads-server-manager)
     - Right click on All Servers > Add Servers > type "ad" and click "find now" > select the file server hostname > After completion the all servers category should appear
@@ -95,3 +95,28 @@ Reboot, log in to the **domain** (not the local host) as savannah\administrator
 
 ***
 Active Directory Users on mgmt01-savannah
+
+Active Directory Users and Computers:
+* savannah.ciak (normal user)
+* savannah.ciak-adm (named domain admin)
+  - Add -adm account to the Domain Admins group
+
+***
+
+NEW CHANGE: DNS MANAGER is now on the ad01-savannah, not the current mgmt01-savannah
+* To access the DNS Manager GUI on ad01-savannah via mgmt01-savannah, do the following: 
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS265/assets/113316987/9fcab111-be36-42a6-baf9-2a6531800ac6)
+
+* Create a Reverse Lookup Zone for the 10.0.5 network
+* Create an A record and PTR record for fw01-yourname (10.0.5.2)
+* Manually add the PTR records for ad01 (10.0.5.5) and mgmt01 (10.0.5.10)
+* Might as well add records for wks01-savannah right now too (10.0.5.100)
+
+Test savannah.ciak-adm login on mgmt01-savannah
+
+Do the necessary tasks to add wks01-savannah to the domain
+- Either network and sharing center or cmd commands to join domain
+- change DNS lookup to ad01-savannah at 10.0.5.5 
+- Check PTR and A records
+- Check connectivity with pings of IPs and Hostnames 
