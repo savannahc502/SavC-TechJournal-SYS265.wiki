@@ -62,3 +62,27 @@ AD/DNS Configuration
       - Manual Windows Update
 
 **NEW CHANGE: AD Configuration via CLI, no GUI**
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS265/assets/113316987/ece71e93-9de0-4764-b8c4-1cb87cf7b869)
+* `powershell` invokes powershell in a cmd cli 
+* `Install-WindowsFeature AD-Domain-Services -IncludeManagementTools`
+* `Install-ADDSForest -DomainName savannah.local`
+  - When complete, you should be the **_domain_** controller, not the local admin of ad01-savannah (savannah\Administrator)
+
+***
+Windows 2019 Server w/ GUI
+* MGMT01 > mgmt01-savannah
+  - Job: remotely manage any server core systems
+
+Configurations: 
+* `sconfig` to do it manually 
+* 10.0.5.10/24 (255.255.255.0)
+* DNS 10.0.5.5 (ad01-savannah)
+* join to savannah.local
+  - TROUBLESHOOT: 
+    - Issue with joining domain, make sure to specify savannah\administrator 
+    - Can check this with `whoami` on the AD
+
+Reboot, log in to the **domain** (not the local host) as savannah\administrator
+
+
