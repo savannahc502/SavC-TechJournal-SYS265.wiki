@@ -76,7 +76,7 @@ Windows 2019 Server w/ GUI
   - Job: remotely manage any server core systems
 
 Configurations: 
-* `sconfig` to do it manually 
+* `sconfig` from command prompt, make updates manual
 * 10.0.5.10/24 (255.255.255.0)
 * DNS 10.0.5.5 (ad01-savannah)
 * join to savannah.local
