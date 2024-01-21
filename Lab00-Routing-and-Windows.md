@@ -122,3 +122,16 @@ Do the necessary tasks to add wks01-savannah to the domain
 - change DNS lookup to ad01-savannah at 10.0.5.5 
 - Check PTR and A records
 - Check connectivity with pings of IPs and Hostnames 
+
+*** 
+
+# New Commands
+* `Get-ADComputer -Filter *`: Lists the computers in the active directory
+* `Get-ADUser -filter 'Name -like "sav*"' -Properties MemberOf`: Lists the users
+* `Gen -DnsClientServerAddress`
+* `Get-DnsServerResourceRecord -ZoneName savannah.local -ComputerName ad01-savannah -RRType A`
+* `Get-DnsServerResourceRecord -ZoneName 5.0.10.in-addr.arpa -ComputerName ad01-savannah -RRType PTR`
+
+***
+# Further Research
+
