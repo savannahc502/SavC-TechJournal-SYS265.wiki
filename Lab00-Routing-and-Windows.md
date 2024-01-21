@@ -136,3 +136,23 @@ Do the necessary tasks to add wks01-savannah to the domain
 ***
 # Further Research
 
+## Containerization 
+
+Containers allow software and applications to be packaged and used on different machines but do not contain the dependent OS. Instead, the container draws from the kernel of the OS of the machine they are running on (often giving the adjective "lightweight" to containers". This means that a container is similar to a Virtual Machine since the processes are contained, except that it can "run consistently on any infrastructure" and is not dependent on its own OS. Containers are therefore portable, speedy, and isolated, and make for great testing grounds. Examples of container companies include Docker and Kubernetes. 
+
+Source: https://www.ibm.com/topics/containerization
+
+## DevOps 
+
+DevOps combines "development" and "operations." IT teams that employ DevOps adopt the philosophy that collaborative development will lead to increased efficiency and automation of a company's operations. DevOps will often employ continuous deployment and integration, trying to automate repetitive tasks. An example would be deploying virtual machines each semester for individual students to use on their campus's LAN: creating a script with your DevOps team to automate this process can speed up deployment and reduce errors. DevOps teams will also spend their time researching ways to automate real-time monitoring, like alerts for failed login attempts. 
+
+Source: https://www.techtarget.com/searchitoperations/definition/DevOps
+
+## Windows Server Core
+
+At the start of this lab, I was unfamiliar with the term "Windows Server Core." However, the term is aptly named and semi-self-explanatory. 
+* CLI-only version of the typical Windows Server with a desktop view
+* This is for efficiency's sake, as it is assumed that a majority of the time, the capabilities of the system will be accessed remotely (via SSH, PowerShell, RSAT, PuTTy). 
+  - Less need for memory since there would be less RAM and GUI dependency 
+
+Source: https://learn.microsoft.com/en-us/windows-server/administration/server-core/what-is-server-core
