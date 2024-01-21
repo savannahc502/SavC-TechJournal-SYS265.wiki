@@ -8,6 +8,7 @@ Infrastructure Goal:
 ![image](https://github.com/savannahc502/SavC-TechJournal-SYS265/assets/113316987/b3977317-1067-4c18-ae84-5e569f8a5a87)
 
 ***
+# Lab Notes 
 
 Firewall Configuration: 
 * em0, WAN, network adapter 1
