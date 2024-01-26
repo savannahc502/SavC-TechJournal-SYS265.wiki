@@ -48,3 +48,6 @@ Using the pfSense GUI in WKS01's web browser, I can enable SNMP services on fw01
 
 Requirements for nmon01-savannah: 10.0.5.11/24, DNS’s IP, add domain to the search suffix in network, hostnamed nmon01-savannah, records, sudo named user, disable root SSH, and manage with sudo account via PuTTY or Powershell/SSH from mgmt01 
 * [Disable Root SSH Previous Documentation](https://github.com/savannahc502/SavC-TechJournal-SYS255/wiki/SYS-255-Securing-SSH-Lab)
+* Utlize nmtui to do this [Previous Documentation](https://github.com/savannahc502/SavC-TechJournal-SYS255/wiki/Week-3%3A-Linux)
+
+### Install and test SNMP Client on nmon01
