@@ -61,3 +61,12 @@ Requirements for nmon01-savannah: 10.0.5.11/24, DNS’s IP, add domain to the se
 ![image](https://github.com/savannahc502/SavC-TechJournal-SYS265/assets/113316987/9ed4d320-6df4-4875-9f13-c3a06b9e962d)
 * testing that everything is all set (as it appears) so far
 * `snmpwalk -Os -c SYS265 -v2c fw01-savannah system`
+
+***
+## Install SNMPD (a SNMP Server) on web01
+
+TROUBLESHOOT: Despite lab instructions saying web01-savannah does not need to be in the AD, it actually does to be able to SSH into it. So I went ahead and made the A and PTR records 
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS265/assets/113316987/c3cbb3b4-01ba-4cd1-87f8-5e8246e02ab1)
+* SSH into web01-savannah
+* Run `sudo yum install net-snmp-utils net-snmp`
