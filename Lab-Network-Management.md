@@ -18,3 +18,33 @@ More SNMP Details:
 
 ***
 # Network Management SNMP Lab Procedure
+
+## Web01 Configuration
+web01-savannah Setup: 
+* Normal steps (network adapter, IP address, hostname, local admin user savannah.ciak-loc
+* Skipping the addition to the domain and AD right now
+* Test the functionality
+* 10.0.5.200/24 
+
+Utlize nmtui to do this
+* [Previous Documentation](https://github.com/savannahc502/SavC-TechJournal-SYS255/wiki/Week-3%3A-Linux)
+
+# Configure fw01's SNMP Service 
+Using the pfSense GUI in WKS01's web browser, I can enable SNMP services on fw01-savannah. 
+* Navigate to 10.0.5.2 in the web browser and log in 
+* Three bars top right corner, drop-down the services tab, select SNMP
+* Select "Enable the SNMP Daemon and its controls" (pictured below). 
+  - System Location: Lakeside 
+  - System Contact: Savannah
+  - Read Community String: SYS265
+  - LAN for bind interface
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS265/assets/113316987/c7582619-e0df-45a6-99ac-88359cc2b73d)
+* Restart the SNMP Service 
+  - Red restart arrow 
+
+***
+## Configure Nmon01
+
+Requirements for nmon01-savannah: 10.0.5.11/24, DNS’s IP, add domain to the search suffix in network, hostnamed nmon01-savannah, records, sudo named user, disable root SSH, and manage with sudo account via PuTTY or Powershell/SSH from mgmt01 
+* [Disable Root SSH Previous Documentation](https://github.com/savannahc502/SavC-TechJournal-SYS255/wiki/SYS-255-Securing-SSH-Lab)
