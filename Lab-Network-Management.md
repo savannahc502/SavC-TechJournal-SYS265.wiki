@@ -7,6 +7,8 @@ What is SNMP (Simple Network Management Protocol?
   - Systems can be queried about their general health: CPU Utilization, Disk Utilization and Status, Temperature, Memory, etc
   - SNMP is a method of network management. There is also proprietary agents, log-centric systems, and homegrown systems. 
     - Zabbix, used on DevOps, is an example. 
+
+More SNMP Details: 
 * SNMP uses ports 161/UDP to listen, using a Client/Server pull method
   - Uses 162/UDP to respond to events that it has laid "traps" for
 * SNMP utilizes a `community string`, which is basically a password, sent in clear text & defaulted to “public”, is used to access Read-Only resources.
