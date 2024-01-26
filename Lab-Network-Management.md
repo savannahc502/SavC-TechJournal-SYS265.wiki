@@ -50,4 +50,14 @@ Requirements for nmon01-savannah: 10.0.5.11/24, DNS’s IP, add domain to the se
 * [Disable Root SSH Previous Documentation](https://github.com/savannahc502/SavC-TechJournal-SYS255/wiki/SYS-255-Securing-SSH-Lab)
 * Utlize nmtui to do this [Previous Documentation](https://github.com/savannahc502/SavC-TechJournal-SYS255/wiki/Week-3%3A-Linux)
 
-### Install and test SNMP Client on nmon01
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS265/assets/113316987/a53767c2-f051-4f74-99eb-0dab43ef66a8)
+* This is me testing some commands while ssh'd into nmon01-savannah as the privileged user savannah via mgmt01-savannah's powershell. 
+
+## Install and test SNMP Client on nmon01-savannah
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS265/assets/113316987/2c0f6c99-db4b-41ce-bc4d-5dcc8e0adb03)
+* `sudo yum install net-snmp-utils`
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS265/assets/113316987/9ed4d320-6df4-4875-9f13-c3a06b9e962d)
+* testing that everything is all set (as it appears) so far
+* `snmpwalk -Os -c SYS265 -v2c fw01-savannah system`
