@@ -70,3 +70,37 @@ TROUBLESHOOT: Despite lab instructions saying web01-savannah does not need to be
 ![image](https://github.com/savannahc502/SavC-TechJournal-SYS265/assets/113316987/c3cbb3b4-01ba-4cd1-87f8-5e8246e02ab1)
 * SSH into web01-savannah
 * Run `sudo yum install net-snmp-utils net-snmp`
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS265/assets/113316987/6af1de29-dc72-46a5-acaf-598baa2e3d14)
+* I will now be messing with the /etc/snmp/snmpd.conf file, so I made a backup first 
+
+
+* Wipe the original /etc/snmp/snmpd.conf file and configure the server file with just these lines 
+  - com2sec myNetwork 10.0.5.0/24 SYS265 
+  - group myROGroup v2c myNetwork
+  - view all included .1 80
+  - access myROGroup "" any noauth exact all none none
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS265/assets/113316987/60a9a457-d251-4c9d-8195-2ff024e63871)
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS265/assets/113316987/b3ddc428-8fe9-46d9-992c-e20c8dc6b495)
+
+* Enable and start snmpd service 
+  - `sudo systemctl enable snmpd`
+  - `sudo systemctl start snmpd`
+* Check snmpd status
+  - `sudo systemctl status snmpd`
+* Allow port 161/udp or the snmp service through the firewall permanently
+  - sudo firewall-cmd --add-port=161/udp --permanent
+  - sudo firewall-cmd --add-port=162/udp --permanent
+  - sudo firewall-cmd --reload
+
+Testing Query of web01-savannah from nmon01-savannah
+* Exit web01-savannah and ssh into nmon01-savannah from mgmt01-savannah
+* run `nslookup 10.0.5.200`
+* run `snmpwalk -Os -c SYS265 -v2c web01-savannah system`
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS265/assets/113316987/42033986-6d20-48a4-92e8-80fec55f0194)
+
+***
+## Install SNMP Service on AD01
