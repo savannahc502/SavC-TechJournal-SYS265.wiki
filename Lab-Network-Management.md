@@ -104,3 +104,20 @@ Testing Query of web01-savannah from nmon01-savannah
 
 ***
 ## Install SNMP Service on AD01
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS265/assets/113316987/20e0bd67-7fbf-47f5-8f95-5a6c86e3d57a)
+* Server Manager via mgmt01-savannah > all servers > right click on ad01-savannah > add roles and features
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS265/assets/113316987/328e91ad-3cc3-424b-829f-de5ce645d1bf)
+* Go through normal process and select "SNMP Service" in the features tab. 
+
+***
+## Install SNMP Tools on MGMT01
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS265/assets/113316987/db208b8f-c6b1-4a4e-b9c7-69d2d81704b7)
+* Follow the same steps as the previous but do this on the mgmt01-savannah server for the SNMP Tools (subset of RSAT features, as pictured above). 
+
+***
+## Enable Remote Management on AD01
+Remote Computer Management via server manager in mgmt01-savannah does not work immediately for my remote AD01 Server due to firewall restrictions on the AD01. 
+* To fix this I first need to figure out how to invoke a remote PowerShell session with AD01 from mgmt01. 
