@@ -145,4 +145,7 @@ Remote Computer Management session again, the error should go away.
 ![image](https://github.com/savannahc502/SavC-TechJournal-SYS265/assets/113316987/3e0a455e-02dd-4d5a-96f1-f3d16ca70ee7)
 * more testing of SNMP query functionality against ad01-savannah
 
+***
+# Further Research 
+
 
