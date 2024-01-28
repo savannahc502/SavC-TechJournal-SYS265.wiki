@@ -118,6 +118,31 @@ Testing Query of web01-savannah from nmon01-savannah
 * Follow the same steps as the previous but do this on the mgmt01-savannah server for the SNMP Tools (subset of RSAT features, as pictured above). 
 
 ***
-## Enable Remote Management on AD01
+## Enable Remote Management on AD01 with Remote PowerShell 
 Remote Computer Management via server manager in mgmt01-savannah does not work immediately for my remote AD01 Server due to firewall restrictions on the AD01. 
-* To fix this I first need to figure out how to invoke a remote PowerShell session with AD01 from mgmt01. 
+* To fix this I first need to figure out how to invoke a remote PowerShell session with AD01 from mgmt01.
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS265/assets/113316987/13a6b573-4aa8-4c2c-bd60-ee1f34bb2ac7)
+* `Enter-PSSession -ComputerName ad01-savannah -Credential savannah\administrator`
+  - the admin user on ad01-savannah is savannah\administrator 
+  - Resource [Remote PowerShell Documentation](https://learn.microsoft.com/en-us/powershell/scripting/learn/remoting/running-remote-commands?view=powershell-7.4)
+* `Set-NetFirewallRule -Display Group "Remote Event Log Management -Enabled True`
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS265/assets/113316987/2eb713d9-7554-4c8e-899d-626c6af0da3e)
+Remote Computer Management session again, the error should go away.
+
+***
+## SNMP Service Security Properties on AD01
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS265/assets/113316987/76690854-2ed8-473d-ae6d-e6ee8512678f)
+* Adjust the SNMP service properties on AD01 to add the SYS265 community string and limit queries to those from nmon01-savannah
+ * Restart the SNMP Service on ad01
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS265/assets/113316987/fe13a20a-2958-4a31-9ea1-050c748e74e0)
+* If all is well, this SNMP query to ad01-savannah should work (though the number may vary). 
+
+***
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS265/assets/113316987/3e0a455e-02dd-4d5a-96f1-f3d16ca70ee7)
+* more testing of SNMP query functionality against ad01-savannah
+
+
