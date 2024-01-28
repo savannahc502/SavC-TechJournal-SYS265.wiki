@@ -149,8 +149,53 @@ Remote Computer Management session again, the error should go away.
 # Further Research 
 
 ## Community Strings 
+* An SNMP Community String is similar to a password/userID to allow access to a device's statistics collected via the SNMP. 
+* Only used by SNMPv1/v2 because SNMPv3 uses a username/password authentication
+* There is a security flaw inherent in having a community string be in plaintext since it can easily be captured when monitoring packets 
+* This is why it is very important to limit access and utilize the least privilege of admin accounts for SNMP practice, and why SNMPv3 offers more protection (the username/password can be encrypted). 
+
+Resources: 
+* https://www.paessler.com/whatisansnmpcommunitystring
 
 ## TCP Dump
+* The command `tcpdump` in a CLI allows you to "capture and analyze network traffic going through your system." 
+* This is useful for troubleshooting network issues and determining security flaws 
+  - For example, the ability to see the community string in the lab 
+* There are many different functionalities and flags that can be used with `tcpdump` in Linux. 
+  - Many Linux distributions come with it already installed along with its dependencies 
+* You have to specify the interface you want to capture traffic on. You can list available interfaces with `tcpdump --list-interfaces`
+  - This is a similar functionality to wireshrak, which requires the selection of an interface first 
+* The `-c` flag can limit how many packets you want to capture 
+* The manual page for `tcpdump`: https://www.tcpdump.org/manpages/tcpdump.1.html
+
+Resources: 
+* https://opensource.com/article/18/10/introduction-tcpdump
+* https://www.tcpdump.org/manpages/tcpdump.1.html
 
 ## Object Identifiers (OIDs)
+* An Object Identifier (OID) is a function of SNMP (Simple Management Network Protocol) 
+* An OID is a string of numbers, with each number representing a different number that SNMP utilizes to "generate relevant information about the data that it receives in this format." 
 
+| OID Number | Name | Description | 
+| ---------- | ---- | ----------- | 
+| 1 | ISO | "ISO is the body that helped to establish the standard known as OID" |
+| 2 | ORG | "Indicates that an organization will be identified next" | 
+| 6 | DoD | "United State Department of Defense | 
+| 1 | Internet | "This means that the communication method will occur over the internet or a network" | 
+| 4 | Private | "This means that the device was created by a nongovernmental organization" | 
+| 1 | Enterprise | "The device manufacturer has been designated an enterprise status" | 
+
+OID Formatting: 
+* For devices that are non manufactured by the government, the first six numbers are 136141.
+* Numbers 7-10 represent the organization
+* 11 is the type of device
+* 12 is the remote terminal or not
+* 13-14 is alarms/points
+* 15-17 are ports, port addresses, and port displays
+* 18-19 point number and state of the point 
+
+Management Information Base (MIB)
+* MIB decodes the OIDs to human readable text 
+
+Resources: 
+* https://www.ittsystems.com/snmp-oid-versions-functionality/#wbounce-modal
