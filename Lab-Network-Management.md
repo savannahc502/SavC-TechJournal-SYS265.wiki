@@ -2,7 +2,7 @@ This lab requires completion of [Lab00 Routing and Windows](https://github.com/s
 ***
 
 # SNMP Overview
-What is SNMP (Simple Network Management Protocol? 
+What is SNMP (Simple Network Management Protocol)? 
 * SNMP is a network management set of protocols that can proactively monitor a system. The SNMP admin can set up automatic notifications of the network (like failed login attempts, thresholds of CPU utilization, etc). 
   - Systems can be queried about their general health: CPU Utilization, Disk Utilization and Status, Temperature, Memory, etc
   - SNMP is a method of network management. There is also proprietary agents, log-centric systems, and homegrown systems. 
