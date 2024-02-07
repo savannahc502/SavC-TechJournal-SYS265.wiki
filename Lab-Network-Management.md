@@ -141,6 +141,8 @@ Remote Computer Management session again, the error should go away.
 ![image](https://github.com/savannahc502/SavC-TechJournal-SYS265/assets/113316987/fe13a20a-2958-4a31-9ea1-050c748e74e0)
 * If all is well, this SNMP query to ad01-savannah should work (though the number may vary). 
 
+`PLEASE DO THIS ON MGMT AS WELL -- ANY COMPUTER NEEDS THE SNMP SERVICE CONFIGURED WITH THE COMMUNITY STRING`
+
 ***
 ![image](https://github.com/savannahc502/SavC-TechJournal-SYS265/assets/113316987/3e0a455e-02dd-4d5a-96f1-f3d16ca70ee7)
 * more testing of SNMP query functionality against ad01-savannah
