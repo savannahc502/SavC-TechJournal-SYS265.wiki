@@ -10,7 +10,9 @@ Welcome to the SavC-TechJournal-SYS265 wiki! This chronicles my labs and notes f
 
 ## Week 2: Network Management
 
-[[Lab Network Management]]
+[[Lab Network Management]] > SNMP Setup
 
 * Need Review on SNMP's OIDs/MIBs
   - https://www.dpstele.com/snmp/what-does-oid-network-elements.php
+
+[[Group Project: OpenNMS Installation and Configuration]]
