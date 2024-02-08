@@ -10,6 +10,6 @@ Welcome to the SavC-TechJournal-SYS265 wiki! This chronicles my labs and notes f
 
 ## Week 2: Network Management
 
-[[Lab Network Management]] > SNMP Setup
+[[Lab: SNMP Setup for Network Management]]
 
 [[Group Project: OpenNMS Installation and Configuration]]
