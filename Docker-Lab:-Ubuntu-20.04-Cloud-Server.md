@@ -1,5 +1,5 @@
 # Lab Introduction
-Goal: Setup a Docker Server with Ubuntu 20.04 Cloud Server
+Goal: Setup a Docker Server with Ubuntu 20.04 Cloud Server (10.0.5.12)
 
 PreLab: 
 * LAN Network Adapter
@@ -63,6 +63,7 @@ Resource: https://phoenixnap.com/kb/ubuntu-20-04-change-hostname
 ```
 sudo adduser savannah
 sudo usermod -aG adm savannah 
+sudo adduser savannah sudo 
 id savannah
 su - savannah
 ```
@@ -74,4 +75,12 @@ su - savannah
 sudo vi /etc/ssh/sshd_config
 ```
 * PermitRootLogin yes replace the word Yes with the word No
-* Save and then reset the service: `service ssh restart`
+* Save and then reset the service: `service ssh restart` and `service ssh start`
+
+***
+# Adding docker VM to the DNS
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS265/assets/113316987/97117b70-bd35-4c39-a3bc-4fc604a8d07b)
+
+***
+# Test Connectivity Deliverable 
