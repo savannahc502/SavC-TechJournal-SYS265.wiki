@@ -149,3 +149,81 @@ docker [option] [command] [arguments]
 
 ***
 # Docker Hello World: Ubuntu 20.04
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS265/assets/113316987/097854f0-58ad-492e-995b-6d5735958a5e)
+
+***
+# Install Docker-Compose
+
+Follow Step 1: https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-compose-on-ubuntu-20-04
+
+```
+sudo curl -L "https://github.com/docker/compose/releases/download/1.29.2/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose
+sudo chmod +x /usr/local/bin/docker-compose
+docker-compose --version
+```
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS265/assets/113316987/efb1257d-69b3-48fb-8029-bff3cf86086f)
+
+***
+# Hello SYS265 Docker 
+The following command pulls down an Arch Linux based [docker image](https://hub.docker.com/_/archlinux), invokes it in a container, and runs /bin/echo "HELLO SYS265 SNOWY DAYS '' before deleting the container.
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS265/assets/113316987/93d101ff-0134-4f1c-ba1f-209a696970e0)
+
+***
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS265/assets/113316987/241d4fae-8d94-4ace-a2d9-842180982c1e)
+* You can list the downloaded images on docker01 with `docker images`
+
+***
+# Docker Arch Linux Container
+The following commands will:
+* Print out the current version of Ubuntu on docker01.
+* Print out the current version of docker01's linux kernel.
+* Invoke a container of the stored Ubuntu image as well as an interactive bash command prompt.
+* Print out the kernel being used by the Ubuntu container.
+
+```
+cat /etc/lsb-release
+echo "Current Kernal is: 4(uname -a)" 
+docker run -it archlinux /bin/uname -a
+```
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS265/assets/113316987/a0a91b93-cddd-4bb8-ab13-dba61526c33f)
+
+***
+# Docker Web Application
+The following command will pull down the image, application and dependencies associated with a simple python web application.
+
+```
+docker run -d -P training/webapp python app.py
+docker ps 
+```
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS265/assets/113316987/939609e8-4d37-44a1-892f-4c4f81cd7c47)
+
+***
+# Docker Networking
+
+Docker has configured packet forwarding on your base OS.  In this case, traffic destined to host port PortX/tcp will be sent to the containerized application listening on 5000/tcp.  You will need to allow the port (32768/tcp in this case) that shows up in docker ps through your firewalld firewall and reload.
+
+[Helpful resource](https://askubuntu.com/questions/1259860/on-ubuntu-20-04-how-do-you-open-a-port-in-the-firewall)
+
+```
+sudo ufw enable
+sudo ufw allow 32768
+sudo ufw allow OpenSSH
+sudo ufw reload
+sudo ufw status
+```
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS265/assets/113316987/1cc90e6e-2423-43c9-8d9c-fa99e959be39)
+
+
+Stop the testapp:
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS265/assets/113316987/73b56bba-9079-4f08-8acb-4ccd98f5fc02)
+
+***
+# Dockerized Wordpress
+
