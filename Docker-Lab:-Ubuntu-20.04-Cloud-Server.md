@@ -17,7 +17,7 @@ cd /etc/netplan
 sudo vi 00-installer-config.yaml
 ```
 
-![image](https://github.com/savannahc502/SavC-TechJournal-SYS265/assets/113316987/195196fa-7d83-4cc4-ba09-45107ff6f198)
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS265/assets/113316987/f2c0191c-0278-41e7-9b50-66c196534561)
 
 ```
 sudo netplan apply
@@ -37,6 +37,7 @@ cd /etc/netplan
 sudo vi /etc/hostname
 ```
 * ubuntu should be the only phrase in the file, change it to docker01-savannah 
+  - Troubleshoot w/ @dpzrz 
 
 ```
 sudo vi /etc/hosts
@@ -83,4 +84,68 @@ sudo vi /etc/ssh/sshd_config
 ![image](https://github.com/savannahc502/SavC-TechJournal-SYS265/assets/113316987/97117b70-bd35-4c39-a3bc-4fc604a8d07b)
 
 ***
+# Adding Docker to the Realm
+
+```
+sudo apt-get install realmd
+realm discover savannah.local
+```
+* Install all the required packets listed in this output. In my use case, run the following: 
+
+```
+sudo apt-get update
+sudo apt install sssd sssd-tools libnss-sss libpam-sss adcli samba-common-bin oddjob oddjob-mkhomedir packagekit
+sudo realm join savannah.local
+```
+
+***
 # Test Connectivity Deliverable 
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS265/assets/113316987/4275bbc0-2f13-4a66-852f-64242b040d55)
+
+***
+# Installing Docker
+
+Follow Steps 1-3: https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-20-04
+
+```
+sudo apt update
+sudo apt install apt-transport-https ca-certificates curl software-properties-common
+curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -
+sudo add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/ubuntu focal stable"
+sudo apt install docker-ce
+sudo systemctl status docker
+```
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS265/assets/113316987/d3b24f5e-c517-4e0c-bfc0-b94284738670)
+
+```
+sudo usermod -aG docker savannah
+su - savannah
+groups
+```
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS265/assets/113316987/0d6412d0-bd80-4758-ab42-6cc08c580424)
+
+***
+# Docker Commands Instructions from Digital Ocean
+
+[Step 3 — Using the Docker Command](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-20-04#step-3-using-the-docker-command)
+
+Using docker consists of passing it a chain of options and commands followed by arguments. The syntax takes this form:
+```
+docker [option] [command] [arguments]
+```
+* To view all available subcommands, type: `docker`
+* To view the options available to a specific command, type: `docker docker-subcommand --help`
+* To view system-wide information about Docker, use: `docker info`
+
+*** 
+# Confirming Docker is Running 
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS265/assets/113316987/53c7d814-a7aa-41fe-b828-3da3eeabec1b)
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS265/assets/113316987/f5474dd9-21ea-49b2-ae99-a831b3ec78f5)
+
+***
+# Docker Hello World: Ubuntu 20.04
