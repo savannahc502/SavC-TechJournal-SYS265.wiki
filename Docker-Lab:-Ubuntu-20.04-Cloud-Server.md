@@ -226,4 +226,48 @@ Stop the testapp:
 
 ***
 # Dockerized Wordpress
+Provided Resource: https://github.com/docker/awesome-compose/tree/master/wordpress-mysql 
 
+```
+services:
+  db:
+    # We use a mariadb image which supports both amd64 & arm64 architecture
+    image: mariadb:10.6.4-focal
+    # If you really want to use MySQL, uncomment the following line
+    #image: mysql:8.0.27
+    command: '--default-authentication-plugin=mysql_native_password'
+    volumes:
+      - db_data:/var/lib/mysql
+    restart: always
+    environment:
+      - MYSQL_ROOT_PASSWORD=somewordpress
+      - MYSQL_DATABASE=wordpress
+      - MYSQL_USER=wordpress
+      - MYSQL_PASSWORD=wordpress
+    expose:
+      - 3306
+      - 33060
+  wordpress:
+    image: wordpress:latest
+    ports:
+      - 80:80
+    restart: always
+    environment:
+      - WORDPRESS_DB_HOST=db
+      - WORDPRESS_DB_USER=wordpress
+      - WORDPRESS_DB_PASSWORD=wordpress
+      - WORDPRESS_DB_NAME=wordpress
+volumes:
+  db_data:
+```
+* We can navigate to the .yaml file and use the command `docker compose up -d`. This will trigger progress bars and a readout of installation (@dpzrz) 
+
+```
+docker compose up -d
+docker ps
+```
+* Run that second command to see proper installation 
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS265/assets/113316987/ea39a113-960e-41aa-84bb-6b313d4fa6c1)
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS265/assets/113316987/0acbcff6-e4a9-4aeb-9107-0569df0bd7cc)
