@@ -14,7 +14,7 @@ Welcome to the SavC-TechJournal-SYS265 wiki! This chronicles my labs and notes f
 
 [[Group Project: OpenNMS Installation and Configuration]]
 
-## Week 4: Docker
+## Week 4-5: Docker
 
 [[Docker Lab: Ubuntu 20.04 Cloud Server]]
 
