@@ -1,5 +1,7 @@
 Git and Github are used to store code and scripts. You can pull code from Github onto a computer using git, and you can also push changes to code made on a computer. This lab practices using Git across Windows and Linux VMs and ends in a script that sets up a passwordless SSH login.
 
+For Part 2 of the Lab: https://github.com/savannahc502/SavC-TechJournal-SYS265/wiki/Part-2%3A-Git-and-Linux-SSH-Script
+
 ***
 # Starting up Git
 Install git on docker01: 
@@ -105,6 +107,7 @@ Result:
 
 ![image](https://github.com/savannahc502/SavC-TechJournal-SYS265/assets/113316987/b0237919-7007-4c2f-bc80-e21c326eb08c)
 
+***
 Oops ... the intent was to put the actual hostname in the README file. Figure out the correct use of echo to make that happen: 
 
 ```
@@ -114,9 +117,17 @@ echo $(hostname) >> README.md
 
 Result: 
 
-![image](https://github.com/savannahc502/SavC-TechJournal-SYS265/assets/113316987/30548069-c5c0-428b-9729-5a058de7bcf0)
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS265/assets/113316987/38c103f6-2394-40ef-899d-4999170e3f55)
 
 ***
 # Git pull
 Now the local repository on docker01 is out of sync with the online version because of the push from mgmt01 that is not reflected in the local repo on docker01.
 
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS265/assets/113316987/24d1802b-2148-4e91-b861-266c672f2a86)
+
+```
+git status
+git pull
+```
+
+***
