@@ -21,4 +21,6 @@ Welcome to the SavC-TechJournal-SYS265 wiki! This chronicles my labs and notes f
 [Docker Independent Build Project](https://github.com/savannahc502/SavC-MiniDockerProject)
 
 ## Week 6: Git Deep Dive + Securing SSH
-[[Git and Linux SSH Script]]
+[[Part 1: Git and Linux SSH Script]]
+
+[[Part 2: Git and Linux SSH Script]]
