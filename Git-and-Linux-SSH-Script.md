@@ -10,7 +10,7 @@ sudo apt install git
 ### Git for Pulling GitHub Repositories
 Git is a powerful tool for pulling code from GitHub repositories. 
 ```
-sudo git clone https://github.com/savannahc502/SavC-MiniDockerProject.git
+sudo git clone https://github.com/savannahc502/SavC-MiniDockerProject
 ``` 
 * This will copy the repository to the current working directory
 
