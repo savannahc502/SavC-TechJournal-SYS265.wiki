@@ -67,7 +67,18 @@ Check that the configuration worked by going to docker01 FROM web01:
 ![image](https://github.com/savannahc502/SavC-TechJournal-SYS265/assets/113316987/a1f44540-0fb0-422b-a7cb-b0e09be89621)
 
 *** 
-Let's automate creating authorized ssh users with a script: 
+Let's automate creating authorized ssh users with a script. File to be edited: 
 
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS265/assets/113316987/4d6d1827-b3cb-4cf4-be7b-b1c5e50bfb06)
+
+[HyperLink to ssh script](https://github.com/savannahc502/SavC-TechJournal-SYS265/blob/main/SYS265/linux/centos7/secure-ssh.sh)
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS265/assets/113316987/25eb8477-7811-4ebc-bfd9-34a75e3f2679)
+
+***
+
+Resources for Scripting: 
+* https://stackoverflow.com/questions/36070562/disable-ssh-root-login-by-modifying-etc-ssh-sshd-conf-from-within-a-script
+* https://www.cyberciti.biz/faq/how-to-check-ubuntu-version-in-linux-command-line/ 
 
 
