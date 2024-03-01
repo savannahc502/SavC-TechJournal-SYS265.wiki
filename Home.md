@@ -24,3 +24,6 @@ Welcome to the SavC-TechJournal-SYS265 wiki! This chronicles my labs and notes f
 [[Part 1: Git and Linux SSH Script]]
 
 [[Part 2: Git and Linux SSH Script]]
+
+## Week 7: Ansible and Automation
+[[Deep Dive into Ansible & SSH]]
