@@ -88,3 +88,43 @@ sudo vi /etc/ssh/sshd_config
 
 ***
 Networking Proof Deliverable: 
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS265/assets/113316987/6ea7b2c3-43db-4673-a91a-66fea6bd314a)
+
+***
+SSH and Sudo Login Deliverable: 
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS265/assets/113316987/b681ba77-1f07-4840-ab6b-f7a8c2379a27)
+
+***
+# Installing Ansible
+
+On controller01-savannah: 
+```
+sudo apt install ansible sshpass python3-paramiko 
+```
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS265/assets/113316987/7f4e1e55-a1f6-428e-a4ce-bc2c5dfb882a)
+
+***
+# Passwordless Login
+* Create the directory and file /etc/sudoers.d/sys265 on all Linux systems.
+* Add the following line to those files. That will allow the deployer sudo user to elevate without a password, which is essential for ansible deployments: 
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS265/assets/113316987/a1c17a30-67e7-4d20-acd2-10a40b7c113c)
+
+***
+As the deployer user on controller, create an RSA keypair with a passphrase protected private key and using ssh-copy-id, add deployer@controller's public key to the deployer accounts on ansible1 and ansible2.
+* On controller01-savannah, `ssh-keygen` to generate the key 
+* Copy the key to the other two boxes with `ssh-copy-id -i ~/.ssh/id_rsa.pub username@hostname`
+  - Make sure the user name is the same deployer one! 
+* `eval $(ssh-agent)` will start the ssh agent
+* 'ssh-add -t 14400` will increase the time needed before authenticating again (4 hours in this case)  
+
+Demonstrating passwordless login: 
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS265/assets/113316987/1ca2049f-d47e-4b4b-bbf0-0da8fa9a5546)
+
+***
+# First Ansible Run
+
