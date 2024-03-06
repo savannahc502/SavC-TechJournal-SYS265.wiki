@@ -127,4 +127,41 @@ Demonstrating passwordless login:
 
 ***
 # First Ansible Run
+Setup the following directory hierarchy and inventory file on controller-yourname. The assumption is that ansible1-yourname and ansible2-yourname resolve via DNS. Run the first ansible ping.
 
+From controller01-savannah as deployer user:
+```
+mkdir -p ansible/roles
+cd ansible/
+echo ansible01-savannah >> inventory.txt
+echo ansible02-savannah >> inventory.txt
+cat inventory.txt
+ansible all -m ping -i inventory.txt
+```
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS265/assets/113316987/3f87a85e-730a-49c4-9d35-e8d1276a2ed2)
+
+***
+Try a few ad-hoc operating system commands similar to the use of `id` below:
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS265/assets/113316987/cb260f95-99f7-4bd9-b9c1-bbfe90d4d939)
+
+Examples Deliverable: 
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS265/assets/113316987/05c8b97f-d9c6-4926-bd7a-86d5248ef583)
+
+***
+# Categorizing Hosts by Type in Ansible
+
+Update your inventory to categorize your ansible2 host by type. Then test ping against just the
+hosts under the [webmin] tag: 
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS265/assets/113316987/6fa76fa4-446f-49b0-838e-fa3d5c48b6be)
+
+***
+# webmin playbook installation
+
+[Ansible galaxy](https://galaxy.ansible.com/ui/) is similar to Docker Hub and contains a rich set of Ansible scripts. We are going to use a relatively simple script that installs an administration tool on our Centos server.
+
+## Troubleshooting
+The original command provided did not work, which was `ansible-galaxy install semuadmin.webmin -p roles/` with an error that the playbook no longer exists. 
