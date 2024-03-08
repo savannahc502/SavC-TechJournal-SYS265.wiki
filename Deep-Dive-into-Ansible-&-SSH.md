@@ -119,7 +119,7 @@ As the deployer user on controller, create an RSA keypair with a passphrase prot
 * Copy the key to the other two boxes with `ssh-copy-id -i ~/.ssh/id_rsa.pub username@hostname`
   - Make sure the user name is the same deployer one! 
 * `eval $(ssh-agent)` will start the ssh agent
-* 'ssh-add -t 14400` will increase the time needed before authenticating again (4 hours in this case)  
+* `ssh-add -t 14400` will increase the time needed before authenticating again (4 hours in this case)  
 
 Demonstrating passwordless login: 
 
@@ -202,4 +202,15 @@ Source:
 ![image](https://github.com/savannahc502/SavC-TechJournal-SYS265/assets/113316987/ecc4a955-e449-4eb7-baf2-0808f3417905)
 * `ansible-galaxy role install mrlesmithjr.opennms`
 * Moved the directory since it kept download to .ansible instead of the ansible directory 
-* 
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS265/assets/113316987/72cb3c5c-9841-4ff1-856e-d87d14a6d38b)
+* Next, create the yml file (I used an example provided by the playbook creator)
+  - I changed the hosts specification to opennms, and I added the handlers section
+* MAKE SURE TO SPECIFY only the hosts you want to use! This is easily done with groups. In the above picture, I specified the OpenNMS group. Below is the inventory file that specifies this: 
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS265/assets/113316987/9eb4c064-dc51-4351-8c0d-83b6dd4c1748)
+
+***
+Test Run: 
+* From the Ansible directory, run `ansible-playbook -i inventory.txt roles/opennms.yml`
+  - This must be done so that the inventory file is found and read. This is why the opennms.yml file has a directory specification. 
