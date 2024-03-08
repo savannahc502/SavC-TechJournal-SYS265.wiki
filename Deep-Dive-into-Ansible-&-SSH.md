@@ -196,4 +196,60 @@ Testing Webmin Login:
 # Picking my own Ansible Galaxy Role for ansible01-savannah
 
 Source:
-* 
+* https://galaxy.ansible.com/ui/standalone/roles/mauromedda/ansible_role_git/documentation/
+  - Idea from @dpzrz 
+  - I had A LOT of trouble finding a compatible playbook. I would appreciate maybe some instruction in class on how to navigate the Ansible Galaxy website. 
+
+Installing the Playbook: 
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS265/assets/113316987/b34bf39b-661c-4395-9320-7c92eeaf74c5)
+
+Configurations: 
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS265/assets/113316987/623a18fb-5868-4ff0-ab8f-a0cfd67e48aa)
+
+***
+Ansible Deployment: 
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS265/assets/113316987/2806f95b-72be-4567-b6f2-529817c09be2)
+* `ansible-playbook -i inventory.txt roles/git.yml`
+* Success! Okay so that worked... I really want to get a web service working tooooo 
+
+***
+# Picking my own Ansible Galaxy Role for ansible01-savannah --> Attempt 2
+
+Source:
+* https://galaxy.ansible.com/ui/standalone/roles/acandid/mariadb_apache_wordpress/install/
+
+Installing the playbook: 
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS265/assets/113316987/b3e2723c-a7b8-4eea-8af2-2aa8b55df80d)
+
+***
+Configurations: 
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS265/assets/113316987/8d7cd55d-8ae5-4c7b-ace2-2524390eff09)
+
+***
+Successful Playbook: 
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS265/assets/113316987/2cdc0005-f910-47ad-9ee9-84ab706e55ff)
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS265/assets/113316987/31498d02-5df8-4880-8169-ab1604905a2f)
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS265/assets/113316987/60555193-9f8f-4b89-adf9-000c5c87c88b)
+
+***
+Testing and Troubleshoot: 
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS265/assets/113316987/a9016589-12b2-4e54-ad6e-9c6c65fbac47)
+* The apache install worked, but this should bring me to the Wordpress installation page... 
+* Cannot figure out why this is not working :( 
+
+***
+# Windows Automation
+In Systems Administration 1, we explored the basics of Linux automation with Ansible. We will now see how Windows Administration can be achieved using the same framework.
+
+## Preparing MGMT01 for Ansible
+* Make sure OpenSSH is running on mgmt01 
+
