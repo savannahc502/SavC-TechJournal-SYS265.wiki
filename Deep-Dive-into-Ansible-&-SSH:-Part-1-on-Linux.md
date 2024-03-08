@@ -245,7 +245,3 @@ Testing and Troubleshoot:
 ![image](https://github.com/savannahc502/SavC-TechJournal-SYS265/assets/113316987/a9016589-12b2-4e54-ad6e-9c6c65fbac47)
 * The apache install worked, but this should bring me to the Wordpress installation page... 
 * Cannot figure out why this is not working :( 
-
-***
-[Part 2 of the Lab](https://github.com/savannahc502/SavC-TechJournal-SYS265/wiki/Deep-Dive-into-Ansible-&-SSH:-Part-2-on-Windows)
-
