@@ -1,4 +1,6 @@
 Some material may be copied from my notes, textbooks, online sources, and Champlain College's materials. Copying from this or any of my wikis is discouraged because you risk committing plagiarism and copyright issues.
+
+[Part 2 of the Lab](https://github.com/savannahc502/SavC-TechJournal-SYS265/wiki/Deep-Dive-into-Ansible-&-SSH:-Part-2-on-Windows)
 ***
 
 This lab aims to use an ansible system to setup automatic configurations/software deployments throughout the network, building on a previous lab of SYS255. 
