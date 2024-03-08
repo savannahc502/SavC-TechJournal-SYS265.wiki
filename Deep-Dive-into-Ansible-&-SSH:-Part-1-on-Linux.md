@@ -247,5 +247,5 @@ Testing and Troubleshoot:
 * Cannot figure out why this is not working :( 
 
 ***
-
+[Part 2 of the Lab](https://github.com/savannahc502/SavC-TechJournal-SYS265/wiki/Deep-Dive-into-Ansible-&-SSH:-Part-2-on-Windows)
 
