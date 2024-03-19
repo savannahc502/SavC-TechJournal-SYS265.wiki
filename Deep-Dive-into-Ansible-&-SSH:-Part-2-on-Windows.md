@@ -92,7 +92,7 @@ Successful win_ping:
 ![image](https://github.com/savannahc502/SavC-TechJournal-SYS265/assets/113316987/60bab74b-db6a-4820-b3e2-3f181b803392)
 
 
-Follow the installing SSH Service steps from above! 
+Follow the [installing SSH Service on Windows](https://github.com/savannahc502/SavC-TechJournal-SYS265/wiki/Deep-Dive-into-Ansible-&-SSH:-Part-2-on-Windows#troubleshooting-openssh-installation) steps from above! 
 * If running scripts is [disabled](https://www.oreilly.com/library/view/powershelltm-for-sharepoint/9780133392289/ch02lev1sec10.html), run `Set-ExecutionPolicy unrestricted`
 
 
