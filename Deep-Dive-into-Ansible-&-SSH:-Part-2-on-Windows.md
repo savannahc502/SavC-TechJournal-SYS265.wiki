@@ -85,12 +85,15 @@ Successful win_ping:
 
 * Add wks01 to the inventory under the windows category
 * Open port 22/tcp on wks01 
-  - `netsh advfirewall firewall add rule name="Open Port 80" dir=in action=allow protocol=TCP localport=80`
-  - `netsh advfirewall firewall add rule name="Open Port 80" dir=out action=allow protocol=TCP localport=80`
+  - `netsh advfirewall firewall add rule name="Open Port 22" dir=in action=allow protocol=TCP localport=22`
+  - `netsh advfirewall firewall add rule name="Open Port 22" dir=out action=allow protocol=TCP localport=22`
 * Add the following file to the directory that the ansible commands are being run from: 
 
 ![image](https://github.com/savannahc502/SavC-TechJournal-SYS265/assets/113316987/60bab74b-db6a-4820-b3e2-3f181b803392)
 
+
+Follow the installing SSH Service steps from above! 
+* If running scripts is [disabled](https://www.oreilly.com/library/view/powershelltm-for-sharepoint/9780133392289/ch02lev1sec10.html), run `Set-ExecutionPolicy unrestricted`
 
 
 
