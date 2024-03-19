@@ -113,10 +113,27 @@ I kept getting this error, which did not have a lot of solution documentation on
 
 ![image](https://github.com/savannahc502/SavC-TechJournal-SYS265/assets/113316987/be27daad-333b-4535-836a-7a25ab1c2ffe)
 
-I then decided to manually install Chocolatey on the two target machines using [this guide](https://chocolatey.org/install), which was funny because the script worked afterwards despite ansible insisting that it had installed chocolatey: 
+I then decided to manually install Chocolatey on the two target machines using [this guide](https://chocolatey.org/install), which was funny because the script worked afterwards despite ansible insisting that it had installed chocolatey. 
 
+***
 ```
 Set-ExecutionPolicy Bypass -Scope Process -Force; [System.Net.ServicePointManager]::SecurityProtocol = [System.Net.ServicePointManager]::SecurityProtocol -bor 3072; iex ((New-Object System.Net.WebClient).DownloadString('https://community.chocolatey.org/install.ps1'))
 ```
 * If an error occurs, delete the old chocolatey installation file and run this command again 
 * May need to reboot and re-run installation commands: just follow the instructions of the error messages 
+* Check that chocolatey is running by typing `choco` in PowerShell
+
+***
+
+Before running the choclately install script again, I added NotePad++ to the specified applications. YAML file can be found on my [GitHub](https://github.com/savannahc502/SavC-TechJournal-SYS265/blob/main/SYS265/ansible/roles/windows_software.yml). 
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS265/assets/113316987/8a7a3829-8f69-4058-961f-2a47c0811ff2)
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS265/assets/113316987/c0be9e97-5f7e-4d35-9bde-fea22ef2ffe5)
+
+***
+Screenshot from an ssh session to mgmt01 that displays installed packages 
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS265/assets/113316987/7c315128-319a-4483-8794-745d57f6fc69)
+
+
