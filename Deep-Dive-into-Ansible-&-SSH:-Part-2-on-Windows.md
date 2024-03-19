@@ -119,4 +119,3 @@ I then decided to manually install Chocolatey on the two target machines using [
 Set-ExecutionPolicy Bypass -Scope Process -Force; [System.Net.ServicePointManager]::SecurityProtocol = [System.Net.ServicePointManager]::SecurityProtocol -bor 3072; iex ((New-Object System.Net.WebClient).DownloadString('https://community.chocolatey.org/install.ps1'))
 ```
 * If an error occurs, delete the old chocolatey installation file and run this command again 
-* Restart the target machines after
