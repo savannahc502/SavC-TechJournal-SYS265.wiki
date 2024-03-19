@@ -96,4 +96,15 @@ Follow the [installing SSH Service on Windows](https://github.com/savannahc502/S
 * If running scripts is [disabled](https://www.oreilly.com/library/view/powershelltm-for-sharepoint/9780133392289/ch02lev1sec10.html), run `Set-ExecutionPolicy unrestricted`
 
 
+***
+## Successful win_ping of wks01-savannah and mgmt01-savannah using ansible: 
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS265/assets/113316987/6097d839-1a50-459a-89b4-048d50898ebf)
+
+***
+## Software deployment using win_chocolatey
+
+Construct a new playbook within the roles directory called windows_software.yml. This is a simple playbook that uses built-in ansible functionality as opposed to a downloaded role. The list of tasks below will use a module called win_chocolatey which is a package manager for Windows similar to apt-get or yum that is becoming more popular in enterprises.
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS265/assets/113316987/805eadbe-7901-4688-bbec-147dc0c054c7)
 
