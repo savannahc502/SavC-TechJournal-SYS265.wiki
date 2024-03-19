@@ -20,6 +20,10 @@ Set-Service -Name sshd -StartupType 'Automatic'
 ![image](https://github.com/savannahc502/SavC-TechJournal-SYS265/assets/113316987/9cb3b4f5-fd55-4200-9641-28aec27ff4ce)
 
 ### Troubleshooting OpenSSH Installation 
+Troubleshooting Steps that did not work: 
+* Running different variations of the same command
+* Using a GUI to install it via settings 
+* Trying to change automatic update settings 
 
 Resources Consulted: 
 * https://learn.microsoft.com/en-us/windows-server/administration/openssh/openssh_install_firstuse?tabs=powershell
@@ -27,3 +31,66 @@ Resources Consulted:
   - https://github.com/PowerShell/Win32-OpenSSH/releases/
 * https://youtu.be/bIFPfrxkCDg?si=2m4edsyDMfN7EyLv
 * https://www.saotn.org/install-openssh-in-windows-server/
+
+> Through my troubleshooting and research, I realized that the method of installing OpenSSH Server provided in the lab (PowerShell's Add-WindowsCapability cmdlet) was outdated and errors on occasion. Not much documentation is available on this issue. 
+> > Microsoft has also released a newer method to replace the PowerShell Add-WindowsCapability cmdlet --> .msi Windows Installer installation files. 
+
+After consulting other students in SYS-265, they recommended utilizing this [website](https://www.saotn.org/install-openssh-in-windows-server/#google_vignette) that I found in my research and using an OpenSSH for Windows release from the official PowerShell GitHub page. 
+1. Download the latest release from https://github.com/PowerShell/Win32-OpenSSH/releases 
+2. `Unblock-File .\Downloads\OpenSSH-Win64.zip`
+   - Might have to do this from non-administrator PowerShell 
+3. `Expand-Archive .\Downloads\OpenSSH-Win64.zip -DestinationPath .`
+4. `Copy-Item -Recurse .\OpenSSH-Win64\ 'C:\'`
+5. `&icacls C:\OpenSSH-Win64\libcrypto.dll /grant Everyone:RX`
+6. Run the install-sshd.ps1 from the folder: 
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS265/assets/113316987/c6c9f077-dd8e-42bf-9a79-af1c49663165)
+* https://lazyadmin.nl/powershell/run-a-powershell-script/
+
+
+7. Set the startup to automatic
+  - `&sc.exe config sshd start= auto`
+  - `&sc.exe config ssh-agent start= auto`
+8. Start the OpenSSH Authentication Agent and SSH Server services
+   - `&sc.exe start sshd`
+   - `&sc.exe start ssh-agent`
+9. Open port 22/tcp on the firewall or create custom rule 
+
+This worked!!
+
+***
+## Set Powershell to be the Default Shell for SSH
+
+```
+Set-ItemProperty "HKLM:\Software\Microsoft\Powershell\1\ShellIds" -Name ConsolePrompting -Value $true
+New-ItemProperty -Path HKLM:\SOFTWARE\OpenSSH -Name DefaultShell -Value "C\Windows\System32\WindowsPowerShell\v1.0\powershell.exe" -PropertyType String -Force
+```
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS265/assets/113316987/d8602884-2ccc-4444-8c62-3559c389d4b0)
+
+***
+## Ansible and Windows
+
+Edit the inventory file to appear as below: 
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS265/assets/113316987/7940ba9d-e9f3-4d4d-8481-1ae8c52f6c8f)
+
+***
+Successful win_ping: 
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS265/assets/113316987/2b1f48be-712e-404f-a071-068c89f1d15b)
+
+***
+## Preparing Workstation 
+
+* Add wks01 to the inventory under the windows category
+* Open port 22/tcp on wks01 
+  - `netsh advfirewall firewall add rule name="Open Port 80" dir=in action=allow protocol=TCP localport=80`
+  - `netsh advfirewall firewall add rule name="Open Port 80" dir=out action=allow protocol=TCP localport=80`
+* Add the following file to the directory that the ansible commands are being run from: 
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS265/assets/113316987/60bab74b-db6a-4820-b3e2-3f181b803392)
+
+
+
+
