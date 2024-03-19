@@ -108,3 +108,15 @@ Construct a new playbook within the roles directory called windows_software.yml.
 
 ![image](https://github.com/savannahc502/SavC-TechJournal-SYS265/assets/113316987/805eadbe-7901-4688-bbec-147dc0c054c7)
 
+### Troubleshooting Chocolatey 
+I kept getting this error, which did not have a lot of solution documentation online except that it [may be an issue with OpenSSH or reloading the system after installation](https://github.com/chocolatey/chocolatey-ansible/issues/34): 
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS265/assets/113316987/be27daad-333b-4535-836a-7a25ab1c2ffe)
+
+I then decided to manually install Chocolatey on the two target machines using [this guide](https://chocolatey.org/install), which was funny because the script worked afterwards despite ansible insisting that it had installed chocolatey: 
+
+```
+Set-ExecutionPolicy Bypass -Scope Process -Force; [System.Net.ServicePointManager]::SecurityProtocol = [System.Net.ServicePointManager]::SecurityProtocol -bor 3072; iex ((New-Object System.Net.WebClient).DownloadString('https://community.chocolatey.org/install.ps1'))
+```
+* If an error occurs, delete the old chocolatey installation file and run this command again 
+* Restart the target machines after
