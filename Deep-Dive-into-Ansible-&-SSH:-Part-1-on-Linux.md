@@ -170,7 +170,7 @@ hosts under the [webmin] tag:
 Configure the inventory so that ansible2 is in the webmin group. Create a playbook called webmin.yml within the roles directory that has the displayed content. Recall that there are 2 OS families in play for ansible here: Redhat and Rocky (syntax hint). Don't use tabs, use two spaces for indentation.
 
 ![image](https://github.com/savannahc502/SavC-TechJournal-SYS265/assets/113316987/80393932-0236-48fc-99aa-1fc3637bf50d)
-* [webmin.yml](https://github.com/savannahc502/SavC-TechJournal-SYS265/blob/main/SYS265/ansible/webmin.yml)
+* [webmin.yml](https://github.com/savannahc502/SavC-TechJournal-SYS265/blob/main/SYS265/ansible/roles/webmin.yml)
 
 ***
 Syntax Issue: 
