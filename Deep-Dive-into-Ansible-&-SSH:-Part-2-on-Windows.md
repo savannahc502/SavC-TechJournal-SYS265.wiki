@@ -30,7 +30,7 @@ Resources Consulted:
 * https://woshub.com/connect-to-windows-via-ssh/
   - https://github.com/PowerShell/Win32-OpenSSH/releases/
 * https://youtu.be/bIFPfrxkCDg?si=2m4edsyDMfN7EyLv
-  - Windows Update Error 0x80070422
+  - Windows Update Error 0x80070422 --> Windows Update was turned off, but I didn't want to enable it to automatic 
 * https://www.saotn.org/install-openssh-in-windows-server/
 
 > Through my troubleshooting and research, I realized that the method of installing OpenSSH Server provided in the lab (PowerShell's Add-WindowsCapability cmdlet) was outdated and errors on occasion. Not much documentation is available on this issue. 
