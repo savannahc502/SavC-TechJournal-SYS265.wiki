@@ -59,6 +59,13 @@ After consulting other students in SYS-265, they recommended utilizing this [web
 
 This worked!!
 
+### Summary of OpenSSH Install
+Two Methods of Solving
+* Fix Windows Update to automatic enabled (Error 0x80070422) in services 
+* OpenSSH script install
+
+Why does this happen? OpenSSHUtils used to be in features, but now it is moved and depreciated. This is because Windows has a "baked in" SSH client, but this built-in Windows SSH client is not fully compatible with non-Windows systems or distributions. This is not great for Ansible playbooks, which is why we need OpenSSH on networks with different operating systems/distributions. 
+
 ***
 ## Set Powershell to be the Default Shell for SSH
 
