@@ -48,6 +48,7 @@ Remove-ADOrganizationalUnit -Identity "OU=OU_name,DC=domain,DC=domain(local)" -R
 ### Scripting Practice: 
 
 [ou_add_delete.ps1](https://github.com/savannahc502/SavC-TechJournal-SYS265/blob/main/SYS265/mgmt01/ou_add_delete.ps1)
+* This PowerShell script allows the user to move a computer or user objects to another OU, add an OU, or delete an OU
 
 ***
 
