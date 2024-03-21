@@ -39,7 +39,6 @@ New-ADOrganizationalUnit -Name 'Insert OU Name' -ProtectedFromAccidentalDeletion
 Move-ADobject 'CN=object_name,OU=OU_name,DC=domain,DC=domain(local)' -TargetPath 'OU=new_ou,DC=domain,DC=domain(local)'
 Move-ADobject 'CN=object_name,OU=OU_name,DC=domain,DC=domain(local)' -TargetPath 'OU=new_ou,DC=domain,DC=domain(local)'
 Remove-ADOrganizationalUnit -Identity "OU=OU_name,DC=domain,DC=domain(local)" -Recursive -Confirm:$false
-
 ```
 
 ![image](https://github.com/savannahc502/SavC-TechJournal-SYS265/assets/113316987/470f7011-7e42-4148-ba1b-90ef119fea12)
