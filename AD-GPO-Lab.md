@@ -32,9 +32,20 @@ This lab expands on previous SYS-255 knowledge by introducing the creation of GP
 ***
 We will now utilize this new OU to test out PowerShell commands for creating OU, moving users and computers from one folder to another, and deleting an OU. The commands had to be researched and were not provided in the lab. 
 * In this test, I will use PowerShell on AD01 via MGMT01 to create a Software Deploy OU, move wks01-savannah and savannah.ciak into the OU, and then delete the Test OU. 
+> To open PowerShell on a managed server, right-click on the server name in server manager and choose the PowerShell option. 
+
+```
+New-ADOrganizationalUnit -Name 'Insert OU Name' -ProtectedFromAccidentalDeletion $FALSE
+Move-ADobject 'CN=object_name,OU=OU_name,DC=domain,DC=domain(local)' -TargetPath 'OU=new_ou,DC=domain,DC=domain(local)'
+Move-ADobject 'CN=object_name,OU=OU_name,DC=domain,DC=domain(local)' -TargetPath 'OU=new_ou,DC=domain,DC=domain(local)'
+Remove-ADOrganizationalUnit -Identity "OU=OU_name,DC=domain,DC=domain(local)" -Recursive -Confirm:$false
+
+```
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS265/assets/113316987/470f7011-7e42-4148-ba1b-90ef119fea12)
 
 
-
+***
 Resources for PowerShell Commands: 
 * [Stack Overflow AD OU Deletion](https://stackoverflow.com/questions/23446858/in-powershell-remove-adorganizationalunit-access-is-denied-how-do-i-get-ac)
 * [Microsoft Official Documentation for AD PowerShell Commands](https://learn.microsoft.com/en-us/powershell/module/activedirectory/?view=windowsserver2022-ps)
