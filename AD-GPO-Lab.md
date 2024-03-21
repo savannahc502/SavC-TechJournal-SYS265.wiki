@@ -43,12 +43,16 @@ Remove-ADOrganizationalUnit -Identity "OU=OU_name,DC=domain,DC=domain(local)" -R
 
 ![image](https://github.com/savannahc502/SavC-TechJournal-SYS265/assets/113316987/470f7011-7e42-4148-ba1b-90ef119fea12)
 
+***
+
 ### Scripting Practice
 
 [ou_add_delete.ps1](https://github.com/savannahc502/SavC-TechJournal-SYS265/blob/main/SYS265/mgmt01/ou_add_delete.ps1)
 
-***
-Resources for PowerShell Commands: 
+### Resources for PowerShell Commands: 
 * [Stack Overflow AD OU Deletion](https://stackoverflow.com/questions/23446858/in-powershell-remove-adorganizationalunit-access-is-denied-how-do-i-get-ac)
 * [Microsoft Official Documentation for AD PowerShell Commands](https://learn.microsoft.com/en-us/powershell/module/activedirectory/?view=windowsserver2022-ps)
   - Super helpful! 
+
+***
+## Deploying Software via GPO
