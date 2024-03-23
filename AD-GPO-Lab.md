@@ -113,6 +113,8 @@ Demonstrating access to the Software Share on wks01-savannah with a regular name
 ![image](https://github.com/savannahc502/SavC-TechJournal-SYS265/assets/113316987/1c4f553d-60c3-4aa2-94c1-467ac01dc69e)
 
 *** 
+### Event Logs
+
 With the new GPO setting, run `gpupdate /force` on WKS01, and then allow the restart when prompted. Log on WKS01 under your regular named account and the new GPO should have installed Putty.
 
 To prove that the update went through via a GPO SW Deployment, I can examine log events. 
