@@ -53,7 +53,7 @@ Web Interface PfSense Configuration:
 ## AD/DNS Configuration
 * [Documentation](https://github.com/savannahc502/SavC-TechJournal-SYS255/wiki/Week-2%3A-ADDS-%28Active-Directory-Domain-Services%29)
 * On boot, change admin password when prompted and use default settings
-* [Configuring the File Server with CLI and AD's Server Manager](https://github.com/savannahc502/SavC-TechJournal-SYS255/wiki/Week-7%3A-Server-Core-and-File-Services#configuring-the-file-server-with-cli-and-ads-server-manager)
+* [Configuring the File Server with CLI and AD's Server Manager](https://github.com/savannahc502/SavC-TechJournal-SYS255/wiki/Lab-07%3A-Server-Core-and-File-Services#configuring-the-file-server-with-cli-and-ads-server-manager)
   - `sconfig`
     - Network Settings
       - IP:  10.0.5.5
