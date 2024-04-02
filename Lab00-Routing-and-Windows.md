@@ -10,7 +10,7 @@ Infrastructure Goal:
 ***
 # Lab Notes 
 
-Firewall Configuration: 
+## Firewall Configuration: 
 * em0, WAN, network adapter 1
   - WAN IP is 10.0.17.113/24
   - WAN's upstream gateway is 10.0.17.2
@@ -30,7 +30,7 @@ Web Interface PfSense Configuration:
 * Utilize wks01-savannah to continue firewall configuration 
 
 ***
-wks01-savannah configuration: 
+## wks01-savannah configuration: 
 * Change the PC name to wks01-savannah
 * Add a local admin user [(documentation)](https://github.com/savannahc502/SavC-TechJournal-SYS255/wiki/Week-1%3A-Virutal-Firewall-and-Workstation-Configuration)
   - lusrmgr.msc (Account System Settings) > Users > Add New User (savannah.ciak-loc) > Password Never Expires
@@ -39,7 +39,7 @@ wks01-savannah configuration:
 * Static IP address of 10.0.5.100, netmask of 255.255.255.0 and a gateway and DNS of 10.0.5.2 (your fw01 LAN interface)
 
 ***
-Continued PfSense Configuration
+## Continued PfSense Configuration
 * Navigate to https://10.0.5.2 and login using admin/pfsense
 * Follow the FW wizard and make the following changes:
   * hostname: fw01-savannah
@@ -50,7 +50,7 @@ Continued PfSense Configuration
   * EST timezone
 
 ***
-AD/DNS Configuration
+## AD/DNS Configuration
 * [Documentation](https://github.com/savannahc502/SavC-TechJournal-SYS255/wiki/Week-2%3A-ADDS-%28Active-Directory-Domain-Services%29)
 * On boot, change admin password when prompted and use default settings
 * [Configuring the File Server with CLI and AD's Server Manager](https://github.com/savannahc502/SavC-TechJournal-SYS255/wiki/Week-7%3A-Server-Core-and-File-Services#configuring-the-file-server-with-cli-and-ads-server-manager)
@@ -72,7 +72,7 @@ AD/DNS Configuration
   - When complete, you should be the **_domain_** controller, not the local admin of ad01-savannah (savannah\Administrator)
 
 ***
-Windows 2019 Server w/ GUI
+## Windows 2019 Server w/ GUI
 * MGMT01 > mgmt01-savannah
   - Job: remotely manage any server core systems
 
@@ -96,7 +96,7 @@ Reboot, log in to the **domain** (not the local host) as savannah\administrator
 ![image](https://github.com/savannahc502/SavC-TechJournal-SYS265/assets/113316987/f623ecb5-e69e-4605-9ef6-8f88aeb8954b)
 
 ***
-Active Directory Users on mgmt01-savannah
+## Active Directory Users on mgmt01-savannah
 
 Active Directory Users and Computers:
 * savannah.ciak (normal user)
