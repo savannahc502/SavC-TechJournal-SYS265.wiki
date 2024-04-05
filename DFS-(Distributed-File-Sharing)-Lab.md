@@ -6,6 +6,8 @@ Distributed File Sharing increases reliability, redundancy, and flexibility when
 [Previous Documentation on Server Core 2019 Configurations](https://github.com/savannahc502/SavC-TechJournal-SYS265/wiki/Lab00-Routing-and-Windows#addns-configuration)
 
 Two New Machines, Server Core 2019: 
-* dfs01-savannah
-* dfs02-savannah
+* dfs01-savannah 10.0.5.20
+* dfs02-savannah 10.0.5.21
+
+
 
