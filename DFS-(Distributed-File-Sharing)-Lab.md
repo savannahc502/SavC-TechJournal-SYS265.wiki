@@ -13,6 +13,7 @@ Two New Machines, Windows Server Core 2019:
 * dfs02-savannah 10.0.5.21
 
 Using the previous documentation above and the `sconfig` from the command prompt, change the IP address, netmask (255.255.255.0), gateway (10.0.5.2), DNS server (10.0.5.5), and hostname. Do not join to the domain until the hostnames are changed (savannah.local with domain admin savannah\Administrator). Additionally, add the corresponding forward and reverse lookup zones to the DNS server (accessible through mgmt01-savannah's server manager). 
+* Also a good idea to add a local administrator too each dfs server using `sconfig`
 
 After testing connectivity and DNS name resolution, add both servers to the Server Manager in mgmto1-savannah
 * Server Manager > All Servers > Manage > Add Servers
