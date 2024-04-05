@@ -104,3 +104,49 @@ To create a new folder in the DFS Namespace savannah.local\dfsshare, right-click
 
 ![image](https://github.com/savannahc502/SavC-TechJournal-SYS265/assets/113316987/8373177b-b53b-4657-a2e5-298b13ab5cf5)
 * Say yes to this pop-up so the folders synchronize. This will prompt a pop-up to Replicate Folder for DFS Replication, as shown below: 
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS265/assets/113316987/95de7981-da4c-4ccc-a8e6-853a5461fa81)
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS265/assets/113316987/c5a159ab-f4b2-4f4c-af28-7fd1440d0477)
+
+***
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS265/assets/113316987/ce941ad6-7d1d-48e5-8578-e3632b08a85c)
+* ***Pay attention to the primary member section***
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS265/assets/113316987/25ef19a1-f388-4cc5-8ea3-dc64637ca4dc)
+* Select "Full Mesh" topology 
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS265/assets/113316987/21e6b03f-9eab-4410-98a1-b063cf40eb15)
+
+***
+# Checking Access to DFS Namespace Folder 
+wks01-savannah should be able to access this new folder and the test file now in three ways: dfs01-savannah's share, dfs01-savannah's share, and via the new SYS265 DFS share:
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS265/assets/113316987/fa1d45e3-5a70-4168-840f-bddeefd3e09d)
+
+💣***Hey, what happened to dfs2.txt on dfs2?!***
+
+## Writing to the share
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS265/assets/113316987/a5228815-878d-452a-863c-5a76e6e99cb2)
+
+***
+# Breaking Things Time Woot Woot
+
+Disable the network adapter in dfs01-savannah. Then on WKS01, attempt to access the same 3 shares: 
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS265/assets/113316987/79f8fc5d-e68d-449f-b639-dcc520fb7025)
+
+## Reflection 
+After disabling the network adapter on dfs01-savannah, why is dfs01-savannah's local share is down and dfs02-savannah's share & the DFS share are online? 
+
+When the dfs share is initially assessed, why is it that only one of your test files appears (dfs2.txt is gone)?
+
+***
+# More Testing 
+* With dfs01-savannah still down, add a file to \\dfs2\dfs2 called dfs2-test2.txt
+* Re-run the ls test above on both \\dfs2\dfs2 and on \\yourname.local\dfsshare\sys265
+* Reconnect dfs01-savannah and do the ls test on \\dfs1\dfs1
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS265/assets/113316987/1567dbf5-7d5f-4696-a0f2-cde68e599638)
