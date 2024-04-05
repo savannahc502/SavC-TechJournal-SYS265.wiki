@@ -69,6 +69,18 @@ With the two separate file shares just created on df01-savannah and dfs02-savann
 ***
 # Install DFS
 
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS265/assets/113316987/fa237163-faca-4169-b9fa-a0d7579c045a)
+* Install DFS Management Tools feature as a Remote Server Admin tool for file services on MGMT01.
 
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS265/assets/113316987/856d1198-003b-45eb-8d57-1d803e7ad33b)
+* Add the two server roles DFS Namespace and DFS Replication for file and storage services on MGMT01.
 
- 
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS265/assets/113316987/55e71302-adae-492e-acd2-cb4265cca22c)
+* Add DFS Replication server role to both DFS1 and DFS2.
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS265/assets/113316987/c1201995-2499-4dac-a0b4-bbec52acdc5d)
+* Open the DFS Management Console under file & storage services on MGMT01.
+
+***
+# Configure DFS Namespace
+
