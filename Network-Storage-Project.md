@@ -23,5 +23,5 @@ Complete documentation of how we built the MooseFS environment in VCenter and se
 ## [[Troubleshooting]]
 Problems we ran into during the course of this project. We originally wanted to implement the service Puppet with OpenAFS, but decided to switch courses. We also had to troubleshoot an issue with the MooseFS master controller's ability to detect the disks on the chunk servers. 
 
-## [Pros and Cons](https://github.com/JNicholls2026/SYS-265-PLEX-Media-Server-with-MooseFS/wiki/Pros-and-Cons)
+## [[Pros and Cons]]
 Post-project reflections and conclusion.
