@@ -12,7 +12,7 @@ Two New Machines, Server Core 2019:
 
 Using the previous documentation above and the `sconfig` from the command prompt, change the IP address, netmask (255.255.255.0), gateway (10.0.5.2), DNS server (10.0.5.5), and hostname. Do not join to the domain until the hostnames are changed (savannah.local). Additionally, add the corresponding forward and reverse lookup zones to the DNS server (accessible through mgmt01-savannah's server manager). 
 
-Add testing connectivity and DNS name resolution, add both servers to the Server Manager in mgmto1-savannah
+After testing connectivity and DNS name resolution, add both servers to the Server Manager in mgmto1-savannah
 * Server Manager > All Servers > Manage > Add Servers
 
 ***
