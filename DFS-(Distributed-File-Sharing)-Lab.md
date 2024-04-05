@@ -140,8 +140,10 @@ Disable the network adapter in dfs01-savannah. Then on WKS01, attempt to access 
 
 ## Reflection 
 After disabling the network adapter on dfs01-savannah, why is dfs01-savannah's local share is down and dfs02-savannah's share & the DFS share are online? 
+* The point of setting up two file-share servers was to create distributed file-sharing redundancy. When one file server goes down, the other can still service the network. When we initialized the Folder in the DFS Namespace containing both shares on the two dfs machines, I selected yes to creating a replication group. This means that folders replicate each other's content onto each share when a file is created. So, when dfs01-savannah went down, dfs02-savannah was still able to service the SYS265 share. 
 
 When the dfs share is initially assessed, why is it that only one of your test files appears (dfs2.txt is gone)?
+* When we initialized the Folder in the DFS Namespace containing both shares on the two dfs machines, I selected yes to creating a replication group and set the primary member as dfs01-savannah. The description on that configuration page stated "select the server that contains the content you want to replicate to other folder targets. This server is known as the primary member." Since the df2.txt file was on the dfs02-savannah share, it was overridden by the replication of the contents in the df01-savannah share. This allowed for easy syncing, but may not be great in a scenario where one is trying to merge many documents from two different shares into one. 
 
 ***
 # More Testing 
