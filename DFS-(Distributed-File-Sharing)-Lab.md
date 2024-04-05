@@ -33,5 +33,42 @@ Install the file server role on both dfs01-savannah and dfs02-savannah
 
 Now, using Server Manager on mgmt01-savannah, enter computer management on dfs01-savannah. 
 
+***
+## Troubleshooting
 ![image](https://github.com/savannahc502/SavC-TechJournal-SYS265/assets/113316987/b3023e8c-18af-4e06-a4e6-3d90bb0f7661)
-* Unfortuenly, I recevied this error
+* Unfortunately, I received this error.
+* [Walkthrough](https://www.wintips.org/fix-computer-cannot-be-connected-you-must-enable-com-network-access-in-windows-firewall/#method-2) found to resolve this issue 
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS265/assets/113316987/9871a215-850f-4750-8b46-61ad0118e09a)
+* Enable this 
+* On server manager and the dfs boxes, CMD as Administrator run `gpupdate /force`
+
+***
+Now, using Server Manager on mgmt01-savannah, enter computer management on dfs01-savannah. Create a new Share named ‘dfs1’ with a folder path of C:\dfs1 which allows Domain Admins full access & others read-only access. ***Take note of the share paths for later***
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS265/assets/113316987/311ee660-bd92-4ff8-894d-a0f4b0f27b8f)
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS265/assets/113316987/1af5d5a8-8ff6-4fb0-8756-f8f0a5b1551d)
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS265/assets/113316987/7a2915e2-d86f-4c53-8e69-eca49163a801)
+
+***Repeat this file share creation for dfs02-savannah***
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS265/assets/113316987/da1138b7-8869-48ca-8483-f1fecc3aab65)
+
+***
+# Testing New File Shares 
+With the two separate file shares just created on df01-savannah and dfs02-savannah, the workstation should be able to access these. I will be testing this with my domain administrator account on wks01-savannah and creating a test file in each. 
+* Share path one: \\dfs01-savannah.savannah.local\dfs1
+  - \\dfs01-savannah\dfs1 will also work
+* Share path two: \\dfs02-savannah.savannah.local\dfs2
+  - \\dfs02-savannah\dfs2 will also work
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS265/assets/113316987/2333e759-fb65-4d32-96b7-3a1fc7cdf607)
+
+***
+# Install DFS
+
+
+
+ 
