@@ -17,6 +17,7 @@ Welcome to the SavC-TechJournal-SYS265 wiki! This chronicles my labs and notes f
 [[Docker Lab: Ubuntu 20.04 Cloud Server]]
 
 [Docker Independent Build Project](https://github.com/savannahc502/SavC-MiniDockerProject)
+> Separate Repository 
 
 ## Week 6: Git Deep Dive + Securing SSH
 [[Part 1: Git and Linux SSH Script]]
