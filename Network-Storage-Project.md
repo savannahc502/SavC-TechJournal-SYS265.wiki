@@ -1,6 +1,8 @@
 # PLEX Media Server with MooseFS
 SYS-265, Champlain College Network Storage Project completed by Savannah Ciak, Lily Pouliot, and James Nicholls. 
 
+[Original Page Published on @JNicholls2026 Page](https://github.com/JNicholls2026/SYS-265-PLEX-Media-Server-with-MooseFS/wiki)
+
 ***
 # Introduction
 MooseFS is an open-source, Linux-supported distributed file-sharing system that provides redundancy and file replication. When one file server fails, the other should be able to take over. 
