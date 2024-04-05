@@ -1,0 +1,27 @@
+# PLEX Media Server with MooseFS
+SYS-265, Champlain College Network Storage Project completed by Savannah Ciak, Lily Pouliot, and James Nicholls. 
+
+***
+# Introduction
+MooseFS is an open-source, Linux-supported distributed file-sharing system that provides redundancy and file replication. When one file server fails, the other should be able to take over. 
+
+MooseFS environments have four components: 
+* Master Controllers: The server(s) that monitors the rest of the nodes in the environment. Has a web GUI. 
+* Chunks: The servers that store files and replicate between each other.
+* Metalogger: Backups data from the master controller, including logs. 
+* Clients: Servers that have a directory mounted to the chunks and can access the files on the chunks
+
+***
+# Project Components
+
+## [[Slide Deck Overview]]
+Presentation screenshots from the demonstration video we created. 
+
+## [[Configuration]]
+Complete documentation of how we built the MooseFS environment in VCenter and setup Plex Media's Storage to utilize the distributed file sharing system. 
+
+## [[Troubleshooting]]
+Problems we ran into during the course of this project. We originally wanted to implement the service Puppet with OpenAFS, but decided to switch courses. We also had to troubleshoot an issue with the MooseFS master controller's ability to detect the disks on the chunk servers. 
+
+## [Pros and Cons](https://github.com/JNicholls2026/SYS-265-PLEX-Media-Server-with-MooseFS/wiki/Pros-and-Cons)
+Post-project reflections and conclusion.
