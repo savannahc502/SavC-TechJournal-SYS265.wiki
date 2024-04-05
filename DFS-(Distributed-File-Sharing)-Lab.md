@@ -84,3 +84,23 @@ With the two separate file shares just created on df01-savannah and dfs02-savann
 ***
 # Configure DFS Namespace
 
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS265/assets/113316987/702cf3f9-9be8-4b0b-ac18-606c62a80864)
+
+Create a new DFS Namespace on mgmt01-savannah, making it a namespace server. Name the namespace “dfsshare”, editing the share permissions to allow all users read & write to a local path of C:\DFSRoots\dfshare for a domain-based namespace.
+* Right Click "Namespace" > New Namesapce... 
+* In namespace server, select mgmt01-savannah
+* dfsshare as the name in Namespace Name and Settings 
+  * Go to edit settings on this page > make sure local path of C:\DFSRoots\dfsshare > change permissions accordingly (in this case all users read and write permissions) 
+* Keep domain-based namespace default in Namespace Type 
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS265/assets/113316987/4b2d062d-d3f8-4c7a-a548-771c9263d291)
+
+***
+# Creating a Folder in a DFS Namespace
+To create a new folder in the DFS Namespace savannah.local\dfsshare, right-click on the namespace name and select "New Folder..." 
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS265/assets/113316987/feff58c2-1dab-4a03-9aa0-077106cdda93)
+* In the folder targets, add the share paths from earlier in the lab (as seen above) 
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS265/assets/113316987/8373177b-b53b-4657-a2e5-298b13ab5cf5)
+* Say yes to this pop-up so the folders synchronize. This will prompt a pop-up to Replicate Folder for DFS Replication, as shown below: 
