@@ -233,7 +233,7 @@ Next screen, select the “Browse for Media Folder) and select the specific moun
 
 ### Testing Plex Access to the Mounted Directory 
 Download an mp4 file into the mounted directory (/mnt/mfs) 
-* For our project, we downloaded an [mp4 file](https://github.com/JNicholls2026/SYS-265-PLEX-Media-Server-with-MooseFS/raw/main/Pelican%E2%80%99t%20eat%20a%20Capybara.mp4) to this GitHub repository and then downloaded it on the nmon02-savannah machine using `wget` command 
+* For our project, we downloaded an [mp4 file](https://github.com/savannahc502/SavC-TechJournal-SYS265/tree/main/SYS265/network_storage) to this GitHub repository and then downloaded it on the nmon02-savannah machine using `wget` command 
 
 ![image](https://github.com/JNicholls2026/SYS-265-PLEX-Media-Server-with-MooseFS/assets/113316987/5f7ce1c7-3002-4a5a-812c-6681853959e0)
 * Should be accessible in the Library now!!! 
