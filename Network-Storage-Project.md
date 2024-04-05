@@ -13,6 +13,12 @@ MooseFS environments have four components:
 * Metalogger: Backups data from the master controller, including logs. 
 * Clients: Servers that have a directory mounted to the chunks and can access the files on the chunks
 
+Plex Media Storage is a service with a web GUI that allows a user to access a library of films and TV, and upload their own videos to distribute across their network. 
+* We made nmon01-savannah a client of our MooseFS cluster with a mounted directory /mnt/mfs. 
+* The nmon01-savannah server was installed with Plex and then accessed on a browser via 10.0.5.13:32400. Then, we attached one of our personal Plex library’s storage to the mounted directory. 
+
+Whenever we upload a file to that Plex library, it would be replicated across the chunk servers and and accessible by any MooseFS client in our cluster that was configured with the mounted directory. 
+
 ***
 # Project Components
 
