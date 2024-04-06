@@ -20,7 +20,7 @@ Infrastructure Goal:
 * Upon bootup, the firewall will take a second to time out on the configurations. This is because it is trying to reach a dhcp that does not exist. 
 
 Firewall Interface Configuration: 
-* Detailed Instructions [Here](https://github.com/savannahc502/SavC-TechJournal-SYS255/wiki/Week-1%3A-Virutal-Firewall-and-Workstation-Configuration)
+* Detailed Instructions [Here](https://github.com/savannahc502/SavC-TechJournal-SYS255/wiki/Lab-01%3A-Environment-Setup)
 * Follow choice 2 to set interface IPs manually
 * Check connectivity with ping in the shell (8)
 
