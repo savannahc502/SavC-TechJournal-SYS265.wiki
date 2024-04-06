@@ -29,13 +29,12 @@ Presentation screenshots from the demonstration video we created.
 Complete documentation of how we built the MooseFS environment in VCenter and setup Plex Media's Storage to utilize the distributed file sharing system. 
 
 ## [[Troubleshooting]]
-Problems we ran into during the course of this project. We originally wanted to implement the service Puppet with OpenAFS, but decided to switch courses. We also had to troubleshoot an issue with the MooseFS master controller's ability to detect the disks on the chunk servers. 
+Problems we ran into during the course of this project. 
 
 ## [[Pros and Cons]]
 Post-project reflections and conclusion.
 
 ## [[Personal Reflection By Savannah]]
-
 My personal thoughts on this project and what I learned. 
 
 ## [[References]]
