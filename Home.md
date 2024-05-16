@@ -41,4 +41,5 @@ Welcome to the SavC-TechJournal-SYS265 wiki! This chronicles my labs and notes f
 
 ## Weeks 10-15: Final Project
 
-[Final Project Documentation](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project): The GitHub repo with all documentation is hosted on Lily Pouliot's GitHub profile. 
+[Final Project Documentation](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project)
+> The GitHub repo with all documentation is hosted on Lily Pouliot's GitHub profile. 
