@@ -1,5 +1,16 @@
 # SYS-265 Welcome
 Welcome to the SavC-TechJournal-SYS265 wiki! This chronicles my labs and notes from Champlain College's SYS-265 class. Some material may be copied from my notes, textbooks, online sources, and Champlain College's materials. **Copying from this or any of my wikis is discouraged due to your risk of committing plagiarism and copyright issues.** 
+***
+# Highlights
+
+## Weeks 10-15: Final Project
+
+[Final Project Documentation](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project)
+> The GitHub repo with all documentation is hosted on Lily Pouliot's GitHub profile. 
+
+This project was completed by Lily Pouliot, Savannah Ciak, and Diego Perez as a final project for their SYS265 (System Administration II) class at Champlain College.
+
+Our goal was to build a medium-sized enterprise from scratch using VMs that were deployed to us on Vcenter. We were tasked with completing this using GitHub issues, wiki, labels, milestones and boards -- most of which were unfamiliar to us before this. This documentation will include comprehensive build documentation and verification tests in the form of a simplified Requirements Verification Traceability Matrix (RVTM).
 
 ***
 ## Week 1: Course Overview & Lab Prep
@@ -39,7 +50,3 @@ Welcome to the SavC-TechJournal-SYS265 wiki! This chronicles my labs and notes f
 
 [[Network Storage Project]]
 
-## Weeks 10-15: Final Project
-
-[Final Project Documentation](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project)
-> The GitHub repo with all documentation is hosted on Lily Pouliot's GitHub profile. 
