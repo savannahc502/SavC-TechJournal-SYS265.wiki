@@ -27,7 +27,7 @@ web01-savannah Setup:
 * 10.0.5.200/24 
 
 Utlize nmtui to do this
-* [Previous Documentation](https://github.com/savannahc502/SavC-TechJournal-SYS255/wiki/Week-3%3A-Linux)
+* [Previous Documentation](https://github.com/savannahc502/SavC-TechJournal-SYS255/wiki/Lab-03%3A-Linux-and-DHCP)
 
 # Configure fw01's SNMP Service 
 Using the pfSense GUI in WKS01's web browser, I can enable SNMP services on fw01-savannah. 
